@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+*.dss
+*.so
+*.dylib
+*.dll
+# Bundled shared libraries ARE tracked
+!src/hecdss/lib/*.dll
+!src/hecdss/lib/*.so
+!src/hecdss/lib/*.dylib
+.venv/
+venv/
